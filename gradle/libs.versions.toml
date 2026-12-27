@@ -7,7 +7,7 @@ velocity = "4.3.1"
 miniplaceholders  = "3.2.0"
 
 blossom = "2.2.0"
-runvelocity = "3.1.0"
+runvelocity = "3.2.0"
 
 [libraries]
 
